@@ -1,0 +1,7 @@
+.venv/
+data/
+.env
+.DS_Store
+nordex_dbt/target/
+nordex_dbt/dbt_packages/
+nordex_dbt/logs/

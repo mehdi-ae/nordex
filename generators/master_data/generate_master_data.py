@@ -20,7 +20,7 @@ SEED = 42
 rng = np.random.default_rng(SEED)
 
 # data/ lives one level up from this system folder (…/data_generation/data)
-DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 DATA_DIR.mkdir(exist_ok=True)
 
 N_PRODUCTS = 1500

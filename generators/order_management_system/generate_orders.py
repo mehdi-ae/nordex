@@ -22,7 +22,7 @@ import pandas as pd
 
 SEED = 42
 rng = np.random.default_rng(SEED)
-DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 
 ORDERS_PER_DAY = 6000
 MONTH_START = date(2025, 6, 1)

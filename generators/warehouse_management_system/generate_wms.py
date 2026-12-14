@@ -24,7 +24,7 @@ import pandas as pd
 
 SEED = 42
 rng = np.random.default_rng(SEED)
-DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 
 MONTH_START = date(2025, 6, 1)
 DAYS = 30

@@ -1,0 +1,91 @@
+[0m09:11:36.862827 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104222270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10586f610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10586f890>]}
+
+
+============================== 09:11:36.866267 | e6c5d62c-7bb2-403f-ae75-ebaea7ca74aa ==============================
+[0m09:11:36.866267 [info ] [MainThread]: Running with dbt=1.12.8
+[0m09:11:36.866605 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'cache_selected_only': 'False', 'empty': 'None', 'fail_fast': 'False', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'no_print': 'None', 'warn_error': 'None', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'quiet': 'False', 'log_path': 'logs', 'profiles_dir': '/Users/mehdi/.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'hints_enabled': 'True', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'write_json': 'True', 'version_check': 'True', 'target_path': 'None', 'invocation_command': 'dbt debug', 'log_format': 'default', 'printer_width': '80', 'maximum_seed_size_mib': '1'}
+[0m09:11:36.876254 [info ] [MainThread]: dbt version: 1.12.8
+[0m09:11:36.876515 [info ] [MainThread]: python version: 3.13.9
+[0m09:11:36.876658 [info ] [MainThread]: python path: /Users/mehdi/Projects/nordex/.venv/bin/python3
+[0m09:11:36.876788 [info ] [MainThread]: os info: macOS-26.6.2-arm64-arm-64bit-Mach-O
+[0m09:11:37.762111 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+argument of type 'int' is not iterable
+[0m09:11:37.765067 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/mehdi/Projects/nordex/.venv/lib/python3.13/site-packages/dbt/cli/requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/mehdi/Projects/nordex/.venv/lib/python3.13/site-packages/dbt/cli/requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/mehdi/Projects/nordex/.venv/lib/python3.13/site-packages/dbt/cli/main.py", line 440, in debug
+    results = task.run()
+  File "/Users/mehdi/Projects/nordex/.venv/lib/python3.13/site-packages/dbt/task/debug.py", line 114, in run
+    load_profile_status: SubtaskStatus = self._load_profile()
+                                         ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/mehdi/Projects/nordex/.venv/lib/python3.13/site-packages/dbt/task/debug.py", line 205, in _load_profile
+    profile: Profile = Profile.render(
+                       ~~~~~~~~~~~~~~^
+        renderer,
+        ^^^^^^^^^
+    ...<5 lines>...
+        getattr(self.args, "threads", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/mehdi/Projects/nordex/.venv/lib/python3.13/site-packages/dbt/config/profile.py", line 404, in render
+    return cls.from_raw_profiles(
+           ~~~~~~~~~~~~~~~~~~~~~^
+        raw_profiles=raw_profiles,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        threads_override=threads_override,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/mehdi/Projects/nordex/.venv/lib/python3.13/site-packages/dbt/config/profile.py", line 370, in from_raw_profiles
+    return cls.from_raw_profile_info(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        raw_profile=raw_profile,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        threads_override=threads_override,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/mehdi/Projects/nordex/.venv/lib/python3.13/site-packages/dbt/config/profile.py", line 316, in from_raw_profile_info
+    target_name, profile_data = cls.render_profile(
+                                ~~~~~~~~~~~~~~~~~~^
+        raw_profile, profile_name, target_override, renderer
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/mehdi/Projects/nordex/.venv/lib/python3.13/site-packages/dbt/config/profile.py", line 275, in render_profile
+    elif "target" in raw_profile:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: argument of type 'int' is not iterable
+
+[0m09:11:37.768797 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.9589549, "process_in_blocks": "0", "process_kernel_time": 0.323009, "process_mem_max_rss": "224165888", "process_out_blocks": "0", "process_user_time": 1.308146}
+[0m09:11:37.769418 [debug] [MainThread]: Command `dbt debug` failed at 09:11:37.769317 after 0.96 seconds
+[0m09:11:37.769897 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113e1cb00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113dd71d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113e29370>]}
+[0m09:11:37.770127 [debug] [MainThread]: Flushing usage events
+[0m09:11:38.206211 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:13:34.847906 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105b72270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1071bf610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1071bf890>]}
+
+
+============================== 09:13:34.851502 | e4fb4ee6-6528-4fea-b55d-2b5b7f67cf1a ==============================
+[0m09:13:34.851502 [info ] [MainThread]: Running with dbt=1.12.8
+[0m09:13:34.851842 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'log_cache_events': 'False', 'profiles_dir': '/Users/mehdi/.dbt', 'introspect': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'write_json': 'True', 'target_path': 'None', 'no_print': 'None', 'log_path': 'logs', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'maximum_seed_size_mib': '1', 'hints_enabled': 'True', 'static_parser': 'True', 'empty': 'None', 'use_colors': 'True', 'indirect_selection': 'eager'}
+[0m09:13:34.861946 [info ] [MainThread]: dbt version: 1.12.8
+[0m09:13:34.862235 [info ] [MainThread]: python version: 3.13.9
+[0m09:13:34.862410 [info ] [MainThread]: python path: /Users/mehdi/Projects/nordex/.venv/bin/python3
+[0m09:13:34.862547 [info ] [MainThread]: os info: macOS-26.6.2-arm64-arm-64bit-Mach-O
+[0m09:13:35.693228 [info ] [MainThread]: Using profiles dir at /Users/mehdi/.dbt
+[0m09:13:35.693530 [info ] [MainThread]: Using profiles.yml file at /Users/mehdi/.dbt/profiles.yml
+[0m09:13:35.693686 [info ] [MainThread]: Using dbt_project.yml file at /Users/mehdi/Projects/nordex/ingestion/dbt_project.yml
+[0m09:13:35.693865 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m09:13:35.697097 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.90246654, "process_in_blocks": "0", "process_kernel_time": 0.302344, "process_mem_max_rss": "228245504", "process_out_blocks": "0", "process_user_time": 1.295219}
+[0m09:13:35.697477 [debug] [MainThread]: Command `dbt debug` failed at 09:13:35.697428 after 0.90 seconds
+[0m09:13:35.697658 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x138cbcb00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x138c76d50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x138cc8f30>]}
+[0m09:13:35.697837 [debug] [MainThread]: Flushing usage events
+[0m09:13:36.137905 [debug] [MainThread]: An error was encountered while trying to flush usage events

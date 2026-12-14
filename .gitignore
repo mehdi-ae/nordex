@@ -5,3 +5,4 @@ data/
 nordex_dbt/target/
 nordex_dbt/dbt_packages/
 nordex_dbt/logs/
+.csv

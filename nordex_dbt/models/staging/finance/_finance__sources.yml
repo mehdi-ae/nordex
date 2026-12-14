@@ -1,0 +1,10 @@
+# models/staging/oms/_oms__sources.yml
+version: 2
+
+sources:
+  - name: finance
+    description: Finance Ledger - transaction et détails financiers par ordre
+    schema: raw_nordex
+    tables:
+      - name: finance_ledger
+        description: Une ligne par transaction financière (pour chaque ordre client)

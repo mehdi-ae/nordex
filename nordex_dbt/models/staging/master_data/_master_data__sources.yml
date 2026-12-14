@@ -1,0 +1,16 @@
+# models/staging/oms/_oms__sources.yml
+version: 2
+
+sources:
+  - name: master_data
+    description: Master Data - données de références pour les produits, les sites, les carriers et les clients
+    schema: raw_nordex
+    tables:
+      - name: carriers
+        description: Une ligne par transporteur.
+      - name: customers
+        description: Une ligne par client.
+      - name: sites
+        description: Une ligne par site.
+      - name: products
+        description: Une ligne par produit

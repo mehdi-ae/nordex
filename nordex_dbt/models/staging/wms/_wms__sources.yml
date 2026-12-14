@@ -1,0 +1,14 @@
+# models/staging/oms/_oms__sources.yml
+version: 2
+
+sources:
+  - name: wms
+    description: Warehouse Management System - stocks et mouvements de marchandises.
+    schema: raw_nordex
+    tables:
+      - name: fulfillments
+        description: Une ligne par ligne de commande, lié à un order_id et les info du site de fulfillment.
+      - name: inventory_snapshots
+        description: Une ligne par date de snapshot d'inventaire, avec les quantités de stock par produit et par site.
+      - name: inbound_receipts
+        description: Une ligne par inbound receipt (réception de marchandises), site et produit, avec les quantités reçues et les dates de réception.

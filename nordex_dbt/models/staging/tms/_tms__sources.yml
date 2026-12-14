@@ -1,0 +1,10 @@
+# models/staging/oms/_oms__sources.yml
+version: 2
+
+sources:
+  - name: tms
+    description: Transportation Management System - commandes clients et lignes de commande.
+    schema: raw_nordex
+    tables:
+      - name: shipments
+        description: Une ligne par shipment (commande client) avec les informations de transport et de livraison.

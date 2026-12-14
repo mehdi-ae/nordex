@@ -1,0 +1,12 @@
+# models/staging/oms/_oms__sources.yml
+version: 2
+
+sources:
+  - name: oms
+    description: Order Management System - commandes clients et lignes de commande.
+    schema: raw_nordex
+    tables:
+      - name: orders
+        description: Une ligne par commande client.
+      - name: order_lines
+        description: Une ligne par article dans une commande.
